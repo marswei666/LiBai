@@ -1,0 +1,1705 @@
+[
+  {
+    "id": "suiye",
+    "year": 701,
+    "age": 0,
+    "place": "碎叶",
+    "placePinyin": "Suìyè",
+    "placeName": {
+      "en": "Suyab",
+      "zh-Hans": "碎叶城",
+      "zh-Hant": "碎葉城",
+      "ja": "砕葉（スイアブ）",
+      "fr": "Suyab",
+      "es": "Suyab"
+    },
+    "story": {
+      "en": "Li Bai was born in 701. Many scholars think it was in Suyab, a Silk Road town in today's Kyrgyzstan. Years later he wrote this poem, remembering how he saw the moon as a little child.",
+      "zh-Hans": "李白生于公元 701 年。很多学者认为他出生在丝绸之路上的碎叶城，在今天的吉尔吉斯斯坦。长大后，他写下这首诗，回忆小时候眼里的月亮。",
+      "zh-Hant": "李白生於西元 701 年。很多學者認為他出生在絲綢之路上的碎葉城，在今天的吉爾吉斯。長大後，他寫下這首詩，回憶小時候眼裡的月亮。",
+      "ja": "李白は701年に生まれました。生まれた場所は、今のキルギスにあったシルクロードの町、砕葉だと考える学者が多くいます。大人になってから、小さいころに見た月を思い出してこの詩を書きました。",
+      "fr": "Li Bai est né en 701. Beaucoup de spécialistes pensent que c'était à Suyab, une ville de la route de la soie, dans l'actuel Kirghizistan. Plus tard, il a écrit ce poème en se rappelant la lune de son enfance.",
+      "es": "Li Bai nació en el año 701. Muchos estudiosos creen que fue en Suyab, una ciudad de la Ruta de la Seda en el actual Kirguistán. Años después escribió este poema recordando cómo veía la luna de niño."
+    },
+    "poem": {
+      "title": "古朗月行（节选）",
+      "titlePinyin": "Gǔ Lǎng Yuè Xíng",
+      "lines": [
+        {
+          "text": "小时不识月，",
+          "pinyin": "xiǎo shí bù shí yuè",
+          "meaning": {
+            "en": "When I was little, I did not know the moon",
+            "zh-Hans": "小时候不认识月亮",
+            "zh-Hant": "小時候不認識月亮",
+            "ja": "小さいころ、月を知らなくて",
+            "fr": "Petit, je ne connaissais pas la lune",
+            "es": "De pequeño no conocía la luna"
+          }
+        },
+        {
+          "text": "呼作白玉盘。",
+          "pinyin": "hū zuò bái yù pán",
+          "meaning": {
+            "en": "I called it a white jade plate",
+            "zh-Hans": "把它叫作白玉做的盘子",
+            "zh-Hant": "把它叫作白玉做的盤子",
+            "ja": "白い玉のお皿と呼んでいた",
+            "fr": "Je l'appelais assiette de jade blanc",
+            "es": "La llamaba plato de jade blanco"
+          }
+        },
+        {
+          "text": "又疑瑶台镜，",
+          "pinyin": "yòu yí yáo tái jìng",
+          "meaning": {
+            "en": "I also wondered if it was a fairy's mirror",
+            "zh-Hans": "又怀疑是仙人的镜子",
+            "zh-Hant": "又懷疑是仙人的鏡子",
+            "ja": "仙人の鏡かもしれないとも思った",
+            "fr": "Ou bien était-ce le miroir des fées",
+            "es": "O quizá era el espejo de las hadas"
+          }
+        },
+        {
+          "text": "飞在青云端。",
+          "pinyin": "fēi zài qīng yún duān",
+          "meaning": {
+            "en": "Flying high above the clouds",
+            "zh-Hans": "飞在高高的云上",
+            "zh-Hant": "飛在高高的雲上",
+            "ja": "雲の上を飛んでいるのかな",
+            "fr": "Volant tout là-haut sur les nuages",
+            "es": "Volando en lo alto de las nubes"
+          }
+        }
+      ],
+      "words": [
+        {
+          "hanzi": "月",
+          "pinyin": "yuè",
+          "image": "moon",
+          "meaning": {
+            "en": "moon",
+            "zh-Hans": "月亮",
+            "zh-Hant": "月亮",
+            "ja": "月",
+            "fr": "lune",
+            "es": "luna"
+          }
+        },
+        {
+          "hanzi": "盘",
+          "pinyin": "pán",
+          "image": "plate",
+          "meaning": {
+            "en": "plate",
+            "zh-Hans": "盘子",
+            "zh-Hant": "盤子",
+            "ja": "お皿",
+            "fr": "assiette",
+            "es": "plato"
+          }
+        },
+        {
+          "hanzi": "镜",
+          "pinyin": "jìng",
+          "image": "mirror",
+          "meaning": {
+            "en": "mirror",
+            "zh-Hans": "镜子",
+            "zh-Hant": "鏡子",
+            "ja": "鏡",
+            "fr": "miroir",
+            "es": "espejo"
+          }
+        },
+        {
+          "hanzi": "云",
+          "pinyin": "yún",
+          "image": "cloud",
+          "meaning": {
+            "en": "cloud",
+            "zh-Hans": "云朵",
+            "zh-Hant": "雲朵",
+            "ja": "雲",
+            "fr": "nuage",
+            "es": "nube"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "emei",
+    "year": 724,
+    "age": 23,
+    "place": "峨眉山",
+    "placePinyin": "Éméi Shān",
+    "placeName": {
+      "en": "Mount Emei",
+      "zh-Hans": "峨眉山",
+      "zh-Hant": "峨眉山",
+      "ja": "峨眉山（がびさん）",
+      "fr": "Mont Emei",
+      "es": "Monte Emei"
+    },
+    "story": {
+      "en": "Li Bai grew up in Sichuan, reading books and practising the sword. In his twenties he left home by boat to see the world. The moon over Mount Emei seemed to travel with him.",
+      "zh-Hans": "李白在四川长大，爱读书，也爱练剑。二十多岁时，他坐船离开家乡去看世界。峨眉山的月亮好像一路陪着他。",
+      "zh-Hant": "李白在四川長大，愛讀書，也愛練劍。二十多歲時，他坐船離開家鄉去看世界。峨眉山的月亮好像一路陪著他。",
+      "ja": "李白は四川で育ち、本を読み、剣の練習もしました。20代のとき、世界を見るために船でふるさとを出ました。峨眉山の月が、ずっとついてきてくれるようでした。",
+      "fr": "Li Bai a grandi au Sichuan, entre les livres et l'épée. À vingt ans passés, il est parti en bateau découvrir le monde. La lune du mont Emei semblait voyager avec lui.",
+      "es": "Li Bai creció en Sichuan, leyendo y practicando con la espada. Con veintitantos años salió en barco a ver el mundo. La luna del monte Emei parecía viajar con él."
+    },
+    "poem": {
+      "title": "峨眉山月歌",
+      "titlePinyin": "Éméi Shān Yuè Gē",
+      "lines": [
+        {
+          "text": "峨眉山月半轮秋，",
+          "pinyin": "é méi shān yuè bàn lún qiū",
+          "meaning": {
+            "en": "A half moon over Mount Emei in autumn",
+            "zh-Hans": "秋天，峨眉山上挂着半个月亮",
+            "zh-Hant": "秋天，峨眉山上掛著半個月亮",
+            "ja": "秋の峨眉山に半分の月",
+            "fr": "Une demi-lune d'automne sur le mont Emei",
+            "es": "Media luna de otoño sobre el monte Emei"
+          }
+        },
+        {
+          "text": "影入平羌江水流。",
+          "pinyin": "yǐng rù píng qiāng jiāng shuǐ liú",
+          "meaning": {
+            "en": "Its reflection flows with the Pingqiang River",
+            "zh-Hans": "月影映在平羌江里，随水流动",
+            "zh-Hant": "月影映在平羌江裡，隨水流動",
+            "ja": "月の影が平羌江の水と流れる",
+            "fr": "Son reflet coule avec la rivière Pingqiang",
+            "es": "Su reflejo fluye con el río Pingqiang"
+          }
+        },
+        {
+          "text": "夜发清溪向三峡，",
+          "pinyin": "yè fā qīng xī xiàng sān xiá",
+          "meaning": {
+            "en": "At night I leave Qingxi for the Three Gorges",
+            "zh-Hans": "夜里从清溪出发，驶向三峡",
+            "zh-Hant": "夜裡從清溪出發，駛向三峽",
+            "ja": "夜、清渓を出て三峡へ向かう",
+            "fr": "La nuit, je quitte Qingxi vers les Trois Gorges",
+            "es": "De noche parto de Qingxi a las Tres Gargantas"
+          }
+        },
+        {
+          "text": "思君不见下渝州。",
+          "pinyin": "sī jūn bú jiàn xià yú zhōu",
+          "meaning": {
+            "en": "Missing you, unseen, I sail down to Yuzhou",
+            "zh-Hans": "想念你却见不到，船已去往渝州",
+            "zh-Hant": "想念你卻見不到，船已去往渝州",
+            "ja": "会えない君を思いながら渝州へ下る",
+            "fr": "Tu me manques, et je descends vers Yuzhou",
+            "es": "Te extraño sin verte y bajo hacia Yuzhou"
+          }
+        }
+      ],
+      "words": [
+        {
+          "hanzi": "山",
+          "pinyin": "shān",
+          "image": "mountain",
+          "meaning": {
+            "en": "mountain",
+            "zh-Hans": "大山",
+            "zh-Hant": "大山",
+            "ja": "山",
+            "fr": "montagne",
+            "es": "montaña"
+          }
+        },
+        {
+          "hanzi": "秋",
+          "pinyin": "qiū",
+          "image": "autumn",
+          "meaning": {
+            "en": "autumn",
+            "zh-Hans": "秋天",
+            "zh-Hant": "秋天",
+            "ja": "秋",
+            "fr": "automne",
+            "es": "otoño"
+          }
+        },
+        {
+          "hanzi": "江",
+          "pinyin": "jiāng",
+          "image": "river",
+          "meaning": {
+            "en": "river",
+            "zh-Hans": "大河",
+            "zh-Hant": "大河",
+            "ja": "川",
+            "fr": "rivière",
+            "es": "río"
+          }
+        },
+        {
+          "hanzi": "夜",
+          "pinyin": "yè",
+          "image": "night",
+          "meaning": {
+            "en": "night",
+            "zh-Hans": "夜晚",
+            "zh-Hant": "夜晚",
+            "ja": "夜",
+            "fr": "nuit",
+            "es": "noche"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "lushan",
+    "year": 725,
+    "age": 24,
+    "place": "庐山",
+    "placePinyin": "Lúshān",
+    "placeName": {
+      "en": "Mount Lu",
+      "zh-Hans": "庐山",
+      "zh-Hant": "廬山",
+      "ja": "廬山（ろざん）",
+      "fr": "Mont Lu",
+      "es": "Monte Lu"
+    },
+    "story": {
+      "en": "At Mount Lu, Li Bai saw a huge waterfall. It was so tall that he imagined the Milky Way pouring down from the sky!",
+      "zh-Hans": "在庐山，李白看到一条巨大的瀑布。瀑布那么高，他想象是银河从天上倒了下来！",
+      "zh-Hant": "在廬山，李白看到一條巨大的瀑布。瀑布那麼高，他想像是銀河從天上倒了下來！",
+      "ja": "廬山で、李白は大きな滝を見ました。あまりに高いので、天の川が空から落ちてきたのかと思いました！",
+      "fr": "Au mont Lu, Li Bai a vu une immense cascade. Elle était si haute qu'il a imaginé la Voie lactée tombant du ciel !",
+      "es": "En el monte Lu, Li Bai vio una cascada enorme. ¡Era tan alta que imaginó la Vía Láctea cayendo del cielo!"
+    },
+    "poem": {
+      "title": "望庐山瀑布",
+      "titlePinyin": "Wàng Lúshān Pùbù",
+      "lines": [
+        {
+          "text": "日照香炉生紫烟，",
+          "pinyin": "rì zhào xiāng lú shēng zǐ yān",
+          "meaning": {
+            "en": "Sunlight on Incense Burner Peak makes purple mist",
+            "zh-Hans": "太阳照着香炉峰，升起紫色的烟雾",
+            "zh-Hant": "太陽照著香爐峰，升起紫色的煙霧",
+            "ja": "日が香炉峰を照らし、紫のもやが立つ",
+            "fr": "Le soleil fait naître une brume pourpre au pic de l'Encensoir",
+            "es": "El sol levanta bruma púrpura en el pico del Incensario"
+          }
+        },
+        {
+          "text": "遥看瀑布挂前川。",
+          "pinyin": "yáo kàn pù bù guà qián chuān",
+          "meaning": {
+            "en": "Far off, the waterfall hangs like a river",
+            "zh-Hans": "远远看去，瀑布像一条河挂在山前",
+            "zh-Hant": "遠遠看去，瀑布像一條河掛在山前",
+            "ja": "遠くに見える滝は川をかけたよう",
+            "fr": "Au loin, la cascade pend comme une rivière",
+            "es": "A lo lejos, la cascada cuelga como un río"
+          }
+        },
+        {
+          "text": "飞流直下三千尺，",
+          "pinyin": "fēi liú zhí xià sān qiān chǐ",
+          "meaning": {
+            "en": "The water flies straight down three thousand feet",
+            "zh-Hans": "水流飞快地直落三千尺",
+            "zh-Hant": "水流飛快地直落三千尺",
+            "ja": "水はまっすぐ三千尺も飛び落ちる",
+            "fr": "L'eau s'envole et chute de trois mille pieds",
+            "es": "El agua cae volando tres mil pies"
+          }
+        },
+        {
+          "text": "疑是银河落九天。",
+          "pinyin": "yí shì yín hé luò jiǔ tiān",
+          "meaning": {
+            "en": "Is it the Milky Way falling from the sky?",
+            "zh-Hans": "让人以为是银河从天上落下来",
+            "zh-Hant": "讓人以為是銀河從天上落下來",
+            "ja": "天の川が空から落ちてきたのかな",
+            "fr": "Serait-ce la Voie lactée tombée du ciel ?",
+            "es": "¿Será la Vía Láctea que cae del cielo?"
+          }
+        }
+      ],
+      "words": [
+        {
+          "hanzi": "日",
+          "pinyin": "rì",
+          "image": "sun",
+          "meaning": {
+            "en": "sun",
+            "zh-Hans": "太阳",
+            "zh-Hant": "太陽",
+            "ja": "太陽",
+            "fr": "soleil",
+            "es": "sol"
+          }
+        },
+        {
+          "hanzi": "烟",
+          "pinyin": "yān",
+          "image": "mist",
+          "meaning": {
+            "en": "mist, smoke",
+            "zh-Hans": "烟雾",
+            "zh-Hant": "煙霧",
+            "ja": "けむり",
+            "fr": "brume, fumée",
+            "es": "bruma, humo"
+          }
+        },
+        {
+          "hanzi": "瀑布",
+          "pinyin": "pù bù",
+          "image": "waterfall",
+          "meaning": {
+            "en": "waterfall",
+            "zh-Hans": "瀑布",
+            "zh-Hant": "瀑布",
+            "ja": "滝",
+            "fr": "cascade",
+            "es": "cascada"
+          }
+        },
+        {
+          "hanzi": "银河",
+          "pinyin": "yín hé",
+          "image": "milkyway",
+          "meaning": {
+            "en": "Milky Way",
+            "zh-Hans": "银河",
+            "zh-Hant": "銀河",
+            "ja": "天の川",
+            "fr": "Voie lactée",
+            "es": "Vía Láctea"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "tianmenshan",
+    "year": 725,
+    "age": 24,
+    "place": "天门山",
+    "placePinyin": "Tiānmén Shān",
+    "placeName": {
+      "en": "Mount Tianmen",
+      "zh-Hans": "天门山",
+      "zh-Hant": "天門山",
+      "ja": "天門山（てんもんざん）",
+      "fr": "Mont Tianmen",
+      "es": "Monte Tianmen"
+    },
+    "story": {
+      "en": "Sailing down the Yangtze, Li Bai saw two green mountains facing each other like a giant gate. As his boat moved forward, the mountains seemed to come out to greet him!",
+      "zh-Hans": "李白坐船沿长江而下，看见两座青山面对面站着，像一扇巨大的门。船向前走，青山好像也走出来迎接他！",
+      "zh-Hant": "李白坐船沿長江而下，看見兩座青山面對面站著，像一扇巨大的門。船向前走，青山好像也走出來迎接他！",
+      "ja": "船で長江を下っていた李白は、大きな門のように向かい合う二つの緑の山を見ました。船が進むと、山がむかえに出てきてくれるようでした！",
+      "fr": "En descendant le Yangtsé, Li Bai a vu deux montagnes vertes face à face, comme une porte géante. Sa barque avançait, et les montagnes semblaient venir l'accueillir !",
+      "es": "Navegando por el Yangtsé, Li Bai vio dos montañas verdes frente a frente, como una puerta gigante. Al avanzar su barca, ¡las montañas parecían salir a recibirlo!"
+    },
+    "poem": {
+      "title": "望天门山",
+      "titlePinyin": "Wàng Tiānmén Shān",
+      "lines": [
+        {
+          "text": "天门中断楚江开，",
+          "pinyin": "tiān mén zhōng duàn chǔ jiāng kāi",
+          "meaning": {
+            "en": "The river opens Mount Tianmen like a gate",
+            "zh-Hans": "长江像把天门山从中间冲开",
+            "zh-Hant": "長江像把天門山從中間沖開",
+            "ja": "長江が天門山をまん中から開いたよう",
+            "fr": "Le fleuve ouvre le mont Tianmen en deux",
+            "es": "El río abre en dos el monte Tianmen"
+          }
+        },
+        {
+          "text": "碧水东流至此回。",
+          "pinyin": "bì shuǐ dōng liú zhì cǐ huí",
+          "meaning": {
+            "en": "Green water flows east and swirls around here",
+            "zh-Hans": "碧绿的江水向东流，到这里打着转",
+            "zh-Hant": "碧綠的江水向東流，到這裡打著轉",
+            "ja": "東へ流れる緑の水がここで渦をまく",
+            "fr": "L'eau verte coule vers l'est et tourbillonne ici",
+            "es": "El agua verde va al este y aquí forma remolinos"
+          }
+        },
+        {
+          "text": "两岸青山相对出，",
+          "pinyin": "liǎng àn qīng shān xiāng duì chū",
+          "meaning": {
+            "en": "Green mountains step out from both banks",
+            "zh-Hans": "两岸的青山面对面地出现",
+            "zh-Hant": "兩岸的青山面對面地出現",
+            "ja": "両岸の緑の山が向かい合ってあらわれる",
+            "fr": "Des deux rives surgissent les monts verts",
+            "es": "En ambas orillas surgen montes verdes"
+          }
+        },
+        {
+          "text": "孤帆一片日边来。",
+          "pinyin": "gū fān yí piàn rì biān lái",
+          "meaning": {
+            "en": "A single sail comes from beside the sun",
+            "zh-Hans": "一只小船从太阳那边驶来",
+            "zh-Hant": "一隻小船從太陽那邊駛來",
+            "ja": "舟が一つ、太陽のそばからやって来る",
+            "fr": "Une seule voile arrive du côté du soleil",
+            "es": "Una sola vela llega desde el sol"
+          }
+        }
+      ],
+      "words": [
+        {
+          "hanzi": "门",
+          "pinyin": "mén",
+          "image": "door",
+          "meaning": {
+            "en": "door, gate",
+            "zh-Hans": "大门",
+            "zh-Hant": "大門",
+            "ja": "門",
+            "fr": "porte",
+            "es": "puerta"
+          }
+        },
+        {
+          "hanzi": "开",
+          "pinyin": "kāi",
+          "image": "open",
+          "meaning": {
+            "en": "open",
+            "zh-Hans": "打开",
+            "zh-Hant": "打開",
+            "ja": "開く",
+            "fr": "ouvrir",
+            "es": "abrir"
+          }
+        },
+        {
+          "hanzi": "东",
+          "pinyin": "dōng",
+          "image": "east",
+          "meaning": {
+            "en": "east",
+            "zh-Hans": "东方",
+            "zh-Hant": "東方",
+            "ja": "東",
+            "fr": "est",
+            "es": "este"
+          }
+        },
+        {
+          "hanzi": "两",
+          "pinyin": "liǎng",
+          "image": "two",
+          "meaning": {
+            "en": "two",
+            "zh-Hans": "两个",
+            "zh-Hant": "兩個",
+            "ja": "二つ",
+            "fr": "deux",
+            "es": "dos"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "yangzhou",
+    "year": 726,
+    "age": 25,
+    "place": "扬州",
+    "placePinyin": "Yángzhōu",
+    "placeName": {
+      "en": "Yangzhou",
+      "zh-Hans": "扬州",
+      "zh-Hant": "揚州",
+      "ja": "揚州（ようしゅう）",
+      "fr": "Yangzhou",
+      "es": "Yangzhou"
+    },
+    "story": {
+      "en": "Li Bai fell ill in Yangzhou, far from his family. It is often said that he wrote this poem there, on a night when the moon made him think of home. Do you miss someone far away too?",
+      "zh-Hans": "李白在扬州生病了，离家人很远。人们常说，他就是在这里，在一个月夜想起家乡，写下了这首诗。你也有想念的、住得很远的人吗？",
+      "zh-Hant": "李白在揚州生病了，離家人很遠。人們常說，他就是在這裡，在一個月夜想起家鄉，寫下了這首詩。你也有想念的、住得很遠的人嗎？",
+      "ja": "李白は家族から遠くはなれた揚州で病気になりました。月の夜にふるさとを思い、ここでこの詩を書いたとよく言われています。あなたにも、遠くにいる会いたい人がいますか？",
+      "fr": "Loin de sa famille, Li Bai est tombé malade à Yangzhou. On dit souvent qu'il y a écrit ce poème, une nuit où la lune lui rappelait sa maison. Et toi, quelqu'un de lointain te manque-t-il ?",
+      "es": "Li Bai enfermó en Yangzhou, lejos de su familia. Suele decirse que allí escribió este poema, una noche en que la luna le recordó su hogar. ¿Tú también extrañas a alguien que está lejos?"
+    },
+    "poem": {
+      "title": "静夜思",
+      "titlePinyin": "Jìng Yè Sī",
+      "lines": [
+        {
+          "text": "床前明月光，",
+          "pinyin": "chuáng qián míng yuè guāng",
+          "meaning": {
+            "en": "Bright moonlight before my bed",
+            "zh-Hans": "床前洒满明亮的月光",
+            "zh-Hant": "床前灑滿明亮的月光",
+            "ja": "ベッドの前に明るい月の光",
+            "fr": "Devant mon lit, un clair de lune",
+            "es": "Ante mi cama, la luz de la luna"
+          }
+        },
+        {
+          "text": "疑是地上霜。",
+          "pinyin": "yí shì dì shàng shuāng",
+          "meaning": {
+            "en": "It looks like frost on the ground",
+            "zh-Hans": "好像地上结了一层霜",
+            "zh-Hant": "好像地上結了一層霜",
+            "ja": "地面におりた霜のよう",
+            "fr": "On dirait du givre sur le sol",
+            "es": "Parece escarcha en el suelo"
+          }
+        },
+        {
+          "text": "举头望明月，",
+          "pinyin": "jǔ tóu wàng míng yuè",
+          "meaning": {
+            "en": "I look up at the bright moon",
+            "zh-Hans": "抬起头，看着明月",
+            "zh-Hant": "抬起頭，看著明月",
+            "ja": "顔を上げて明るい月を見る",
+            "fr": "Je lève la tête vers la lune",
+            "es": "Levanto la cabeza y miro la luna"
+          }
+        },
+        {
+          "text": "低头思故乡。",
+          "pinyin": "dī tóu sī gù xiāng",
+          "meaning": {
+            "en": "I look down and think of home",
+            "zh-Hans": "低下头，想念家乡",
+            "zh-Hant": "低下頭，想念家鄉",
+            "ja": "うつむいてふるさとを思う",
+            "fr": "Je baisse la tête et pense à mon pays",
+            "es": "Bajo la cabeza y pienso en mi tierra"
+          }
+        }
+      ],
+      "words": [
+        {
+          "hanzi": "床",
+          "pinyin": "chuáng",
+          "image": "bed",
+          "meaning": {
+            "en": "bed",
+            "zh-Hans": "睡床",
+            "zh-Hant": "睡床",
+            "ja": "ベッド",
+            "fr": "lit",
+            "es": "cama"
+          }
+        },
+        {
+          "hanzi": "霜",
+          "pinyin": "shuāng",
+          "image": "frost",
+          "meaning": {
+            "en": "frost",
+            "zh-Hans": "冰霜",
+            "zh-Hant": "冰霜",
+            "ja": "霜",
+            "fr": "givre",
+            "es": "escarcha"
+          }
+        },
+        {
+          "hanzi": "头",
+          "pinyin": "tóu",
+          "image": "head",
+          "meaning": {
+            "en": "head",
+            "zh-Hans": "脑袋",
+            "zh-Hant": "腦袋",
+            "ja": "頭",
+            "fr": "tête",
+            "es": "cabeza"
+          }
+        },
+        {
+          "hanzi": "故乡",
+          "pinyin": "gù xiāng",
+          "image": "hometown",
+          "meaning": {
+            "en": "hometown",
+            "zh-Hans": "家乡",
+            "zh-Hant": "家鄉",
+            "ja": "ふるさと",
+            "fr": "pays natal",
+            "es": "tierra natal"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "huanghelou",
+    "year": 730,
+    "age": 29,
+    "place": "黄鹤楼",
+    "placePinyin": "Huánghè Lóu",
+    "placeName": {
+      "en": "Yellow Crane Tower",
+      "zh-Hans": "黄鹤楼",
+      "zh-Hant": "黃鶴樓",
+      "ja": "黄鶴楼（こうかくろう）",
+      "fr": "Tour de la Grue jaune",
+      "es": "Torre de la Grulla Amarilla"
+    },
+    "story": {
+      "en": "At Yellow Crane Tower, Li Bai said goodbye to his good friend, the poet Meng Haoran. He stood watching until the boat disappeared into the sky.",
+      "zh-Hans": "在黄鹤楼，李白送别好朋友、诗人孟浩然。他一直站着看，直到小船消失在天边。",
+      "zh-Hant": "在黃鶴樓，李白送別好朋友、詩人孟浩然。他一直站著看，直到小船消失在天邊。",
+      "ja": "黄鶴楼で、李白は親友の詩人、孟浩然を見送りました。船が空のかなたに消えるまで、ずっと立って見ていました。",
+      "fr": "À la tour de la Grue jaune, Li Bai a dit au revoir à son ami, le poète Meng Haoran. Il a regardé la barque jusqu'à ce qu'elle disparaisse dans le ciel.",
+      "es": "En la Torre de la Grulla Amarilla, Li Bai despidió a su buen amigo, el poeta Meng Haoran. Se quedó mirando hasta que la barca desapareció en el cielo."
+    },
+    "poem": {
+      "title": "黄鹤楼送孟浩然之广陵",
+      "titlePinyin": "Huánghè Lóu Sòng Mèng Hàorán Zhī Guǎnglíng",
+      "lines": [
+        {
+          "text": "故人西辞黄鹤楼，",
+          "pinyin": "gù rén xī cí huáng hè lóu",
+          "meaning": {
+            "en": "My old friend leaves Yellow Crane Tower",
+            "zh-Hans": "老朋友在黄鹤楼和我告别",
+            "zh-Hant": "老朋友在黃鶴樓和我告別",
+            "ja": "古い友が黄鶴楼に別れを告げ",
+            "fr": "Mon vieil ami quitte la tour de la Grue jaune",
+            "es": "Mi viejo amigo deja la Torre de la Grulla Amarilla"
+          }
+        },
+        {
+          "text": "烟花三月下扬州。",
+          "pinyin": "yān huā sān yuè xià yáng zhōu",
+          "meaning": {
+            "en": "In misty, flowery spring he sails to Yangzhou",
+            "zh-Hans": "在鲜花盛开的三月去扬州",
+            "zh-Hant": "在鮮花盛開的三月去揚州",
+            "ja": "花がかすむ三月に揚州へ下る",
+            "fr": "Au mois des fleurs, il descend vers Yangzhou",
+            "es": "En el mes de las flores baja hacia Yangzhou"
+          }
+        },
+        {
+          "text": "孤帆远影碧空尽，",
+          "pinyin": "gū fān yuǎn yǐng bì kōng jìn",
+          "meaning": {
+            "en": "His lonely sail fades into the blue sky",
+            "zh-Hans": "孤单的船影消失在蓝天尽头",
+            "zh-Hant": "孤單的船影消失在藍天盡頭",
+            "ja": "一そうの帆が青空のかなたに消え",
+            "fr": "Sa voile seule s'efface dans le ciel bleu",
+            "es": "Su vela solitaria se pierde en el cielo azul"
+          }
+        },
+        {
+          "text": "唯见长江天际流。",
+          "pinyin": "wéi jiàn cháng jiāng tiān jì liú",
+          "meaning": {
+            "en": "I see only the Yangtze flowing to the sky",
+            "zh-Hans": "只看见长江向天边流去",
+            "zh-Hant": "只看見長江向天邊流去",
+            "ja": "見えるのは空へ流れる長江だけ",
+            "fr": "Je ne vois que le Yangtsé couler vers l'horizon",
+            "es": "Solo veo el Yangtsé fluir hacia el horizonte"
+          }
+        }
+      ],
+      "words": [
+        {
+          "hanzi": "楼",
+          "pinyin": "lóu",
+          "image": "tower",
+          "meaning": {
+            "en": "tower",
+            "zh-Hans": "高楼",
+            "zh-Hant": "高樓",
+            "ja": "高い建物",
+            "fr": "tour",
+            "es": "torre"
+          }
+        },
+        {
+          "hanzi": "三月",
+          "pinyin": "sān yuè",
+          "image": "march",
+          "meaning": {
+            "en": "March, third month",
+            "zh-Hans": "三月份",
+            "zh-Hant": "三月份",
+            "ja": "三月",
+            "fr": "mars",
+            "es": "marzo"
+          }
+        },
+        {
+          "hanzi": "黄",
+          "pinyin": "huáng",
+          "image": "yellow",
+          "meaning": {
+            "en": "yellow",
+            "zh-Hans": "黄色",
+            "zh-Hant": "黃色",
+            "ja": "黄色",
+            "fr": "jaune",
+            "es": "amarillo"
+          }
+        },
+        {
+          "hanzi": "远",
+          "pinyin": "yuǎn",
+          "image": "far",
+          "meaning": {
+            "en": "far",
+            "zh-Hans": "很远",
+            "zh-Hant": "很遠",
+            "ja": "遠い",
+            "fr": "loin",
+            "es": "lejos"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "luoyang",
+    "year": 735,
+    "age": 34,
+    "place": "洛阳",
+    "placePinyin": "Luòyáng",
+    "placeName": {
+      "en": "Luoyang",
+      "zh-Hans": "洛阳",
+      "zh-Hant": "洛陽",
+      "ja": "洛陽（らくよう）",
+      "fr": "Luoyang",
+      "es": "Luoyang"
+    },
+    "story": {
+      "en": "One spring night in Luoyang, Li Bai heard a flute somewhere in the dark. It played a farewell song about willow branches, and he thought of home.",
+      "zh-Hans": "一个春天的夜晚，李白在洛阳听见远处有人吹笛子。那是一首叫《折杨柳》的告别曲，他听着听着就想家了。",
+      "zh-Hant": "一個春天的夜晚，李白在洛陽聽見遠處有人吹笛子。那是一首叫《折楊柳》的告別曲，他聽著聽著就想家了。",
+      "ja": "ある春の夜、李白は洛陽で、どこからか流れてくる笛の音を聞きました。それは柳の枝を歌った別れの曲で、ふるさとが恋しくなりました。",
+      "fr": "Une nuit de printemps à Luoyang, Li Bai a entendu une flûte dans le noir. Elle jouait un air d'adieu sur les branches de saule, et il a pensé à sa maison.",
+      "es": "Una noche de primavera en Luoyang, Li Bai oyó una flauta en la oscuridad. Tocaba una canción de despedida sobre ramas de sauce, y pensó en su hogar."
+    },
+    "poem": {
+      "title": "春夜洛城闻笛",
+      "titlePinyin": "Chūn Yè Luò Chéng Wén Dí",
+      "lines": [
+        {
+          "text": "谁家玉笛暗飞声，",
+          "pinyin": "shuí jiā yù dí àn fēi shēng",
+          "meaning": {
+            "en": "Whose flute sends its sound through the dark?",
+            "zh-Hans": "是谁家的笛声在夜里悄悄飞来",
+            "zh-Hant": "是誰家的笛聲在夜裡悄悄飛來",
+            "ja": "だれの笛の音が闇を飛んでくるのだろう",
+            "fr": "De quelle maison vient ce chant de flûte ?",
+            "es": "¿De qué casa vuela este son de flauta?"
+          }
+        },
+        {
+          "text": "散入春风满洛城。",
+          "pinyin": "sàn rù chūn fēng mǎn luò chéng",
+          "meaning": {
+            "en": "Carried on the spring wind, it fills Luoyang",
+            "zh-Hans": "随着春风传遍洛阳城",
+            "zh-Hant": "隨著春風傳遍洛陽城",
+            "ja": "春風にのって洛陽の町に満ちる",
+            "fr": "Le vent de printemps en emplit Luoyang",
+            "es": "El viento de primavera llena con él Luoyang"
+          }
+        },
+        {
+          "text": "此夜曲中闻折柳，",
+          "pinyin": "cǐ yè qǔ zhōng wén zhé liǔ",
+          "meaning": {
+            "en": "Tonight I hear the willow song of farewell",
+            "zh-Hans": "今夜听到《折杨柳》这首曲子",
+            "zh-Hant": "今夜聽到《折楊柳》這首曲子",
+            "ja": "今夜、別れの曲「折楊柳」を聞いて",
+            "fr": "Ce soir, j'entends l'air du saule brisé",
+            "es": "Esta noche oigo la canción del sauce"
+          }
+        },
+        {
+          "text": "何人不起故园情。",
+          "pinyin": "hé rén bù qǐ gù yuán qíng",
+          "meaning": {
+            "en": "Who would not long for home?",
+            "zh-Hans": "谁能不想念家乡呢",
+            "zh-Hant": "誰能不想念家鄉呢",
+            "ja": "ふるさとを思わない人がいるだろうか",
+            "fr": "Qui ne penserait pas à son pays ?",
+            "es": "¿Quién no pensaría en su hogar?"
+          }
+        }
+      ],
+      "words": [
+        {
+          "hanzi": "春",
+          "pinyin": "chūn",
+          "image": "spring",
+          "meaning": {
+            "en": "spring",
+            "zh-Hans": "春天",
+            "zh-Hant": "春天",
+            "ja": "春",
+            "fr": "printemps",
+            "es": "primavera"
+          }
+        },
+        {
+          "hanzi": "飞",
+          "pinyin": "fēi",
+          "image": "fly",
+          "meaning": {
+            "en": "fly",
+            "zh-Hans": "飞翔",
+            "zh-Hant": "飛翔",
+            "ja": "飛ぶ",
+            "fr": "voler",
+            "es": "volar"
+          }
+        },
+        {
+          "hanzi": "柳",
+          "pinyin": "liǔ",
+          "image": "willow",
+          "meaning": {
+            "en": "willow",
+            "zh-Hans": "柳树",
+            "zh-Hant": "柳樹",
+            "ja": "柳",
+            "fr": "saule",
+            "es": "sauce"
+          }
+        },
+        {
+          "hanzi": "城",
+          "pinyin": "chéng",
+          "image": "city",
+          "meaning": {
+            "en": "city",
+            "zh-Hans": "城市",
+            "zh-Hant": "城市",
+            "ja": "町",
+            "fr": "ville",
+            "es": "ciudad"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "changan",
+    "year": 743,
+    "age": 42,
+    "place": "长安",
+    "placePinyin": "Cháng'ān",
+    "placeName": {
+      "en": "Chang'an",
+      "zh-Hans": "长安",
+      "zh-Hant": "長安",
+      "ja": "長安（ちょうあん）",
+      "fr": "Chang'an",
+      "es": "Chang'an"
+    },
+    "story": {
+      "en": "The emperor invited Li Bai to Chang'an, the great capital, now called Xi'an. At the palace he wrote this poem, comparing a lady's beauty to clouds and flowers. But palace life did not suit him, and he soon set off again.",
+      "zh-Hans": "皇帝请李白来到伟大的都城长安，也就是今天的西安。他在皇宫里写下这首诗，用云和花来比喻一位妃子的美丽。可是他不适应宫廷生活，不久又去旅行了。",
+      "zh-Hant": "皇帝請李白來到偉大的都城長安，也就是今天的西安。他在皇宮裡寫下這首詩，用雲和花來比喻一位妃子的美麗。可是他不適應宮廷生活，不久又去旅行了。",
+      "ja": "皇帝にまねかれ、李白は大きな都、長安（今の西安）へ行きました。宮殿で、ある妃の美しさを雲と花にたとえてこの詩を書きました。でも宮殿の暮らしは合わず、やがてまた旅に出ました。",
+      "fr": "L'empereur a invité Li Bai à Chang'an, la grande capitale, aujourd'hui Xi'an. Au palais, il a écrit ce poème qui compare la beauté d'une dame aux nuages et aux fleurs. Mais la vie de palais ne lui allait pas, et il est vite reparti.",
+      "es": "El emperador invitó a Li Bai a Chang'an, la gran capital, hoy Xi'an. En el palacio escribió este poema, que compara la belleza de una dama con nubes y flores. Pero esa vida no era para él y pronto volvió a viajar."
+    },
+    "poem": {
+      "title": "清平调（其一）",
+      "titlePinyin": "Qīng Píng Diào",
+      "lines": [
+        {
+          "text": "云想衣裳花想容，",
+          "pinyin": "yún xiǎng yī cháng huā xiǎng róng",
+          "meaning": {
+            "en": "Clouds recall her dress, flowers recall her face",
+            "zh-Hans": "看到云想起她的衣裳，看到花想起她的容貌",
+            "zh-Hant": "看到雲想起她的衣裳，看到花想起她的容貌",
+            "ja": "雲を見れば衣を、花を見れば顔を思う",
+            "fr": "Les nuages rappellent sa robe, les fleurs son visage",
+            "es": "Las nubes recuerdan su vestido; las flores, su rostro"
+          }
+        },
+        {
+          "text": "春风拂槛露华浓。",
+          "pinyin": "chūn fēng fú jiàn lù huá nóng",
+          "meaning": {
+            "en": "Spring wind brushes the rail, dew shines on flowers",
+            "zh-Hans": "春风吹过栏杆，花上的露珠闪闪发亮",
+            "zh-Hant": "春風吹過欄杆，花上的露珠閃閃發亮",
+            "ja": "春風が手すりをなで、花の露がかがやく",
+            "fr": "Le vent frôle la balustrade, la rosée brille",
+            "es": "La brisa roza la baranda y brilla el rocío"
+          }
+        },
+        {
+          "text": "若非群玉山头见，",
+          "pinyin": "ruò fēi qún yù shān tóu jiàn",
+          "meaning": {
+            "en": "If not seen on the fairies' Jade Mountain",
+            "zh-Hans": "如果不是在仙人住的群玉山上见到",
+            "zh-Hant": "如果不是在仙人住的群玉山上見到",
+            "ja": "仙女の住む群玉山で会えないなら",
+            "fr": "Si on ne la voit pas au mont de Jade des fées",
+            "es": "Si no se la ve en el Monte de Jade de las hadas"
+          }
+        },
+        {
+          "text": "会向瑶台月下逢。",
+          "pinyin": "huì xiàng yáo tái yuè xià féng",
+          "meaning": {
+            "en": "You would meet her at the moonlit fairy terrace",
+            "zh-Hans": "就会在月光下的瑶台遇见",
+            "zh-Hant": "就會在月光下的瑤台遇見",
+            "ja": "月の下の瑶台で会えるだろう",
+            "fr": "On la rencontrera sous la lune, chez les fées",
+            "es": "Se la hallará bajo la luna, en la terraza de las hadas"
+          }
+        }
+      ],
+      "words": [
+        {
+          "hanzi": "想",
+          "pinyin": "xiǎng",
+          "image": "think",
+          "meaning": {
+            "en": "think of",
+            "zh-Hans": "想念",
+            "zh-Hant": "想念",
+            "ja": "思う",
+            "fr": "penser",
+            "es": "pensar"
+          }
+        },
+        {
+          "hanzi": "玉",
+          "pinyin": "yù",
+          "image": "jade",
+          "meaning": {
+            "en": "jade",
+            "zh-Hans": "玉石",
+            "zh-Hant": "玉石",
+            "ja": "玉",
+            "fr": "jade",
+            "es": "jade"
+          }
+        },
+        {
+          "hanzi": "风",
+          "pinyin": "fēng",
+          "image": "wind",
+          "meaning": {
+            "en": "wind",
+            "zh-Hans": "大风",
+            "zh-Hant": "大風",
+            "ja": "風",
+            "fr": "vent",
+            "es": "viento"
+          }
+        },
+        {
+          "hanzi": "下",
+          "pinyin": "xià",
+          "image": "down",
+          "meaning": {
+            "en": "down, under",
+            "zh-Hans": "下面",
+            "zh-Hant": "下面",
+            "ja": "下",
+            "fr": "sous, en bas",
+            "es": "abajo"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "jingtingshan",
+    "year": 753,
+    "age": 52,
+    "place": "敬亭山",
+    "placePinyin": "Jìngtíng Shān",
+    "placeName": {
+      "en": "Mount Jingting",
+      "zh-Hans": "敬亭山",
+      "zh-Hant": "敬亭山",
+      "ja": "敬亭山（けいていざん）",
+      "fr": "Mont Jingting",
+      "es": "Monte Jingting"
+    },
+    "story": {
+      "en": "The birds had flown away and the last cloud drifted off. Li Bai sat alone, looking at the mountain, and felt that the mountain was looking back at him like a friend.",
+      "zh-Hans": "鸟儿飞走了，最后一朵云也飘走了。李白一个人坐着看山，觉得山也像朋友一样看着他。",
+      "zh-Hant": "鳥兒飛走了，最後一朵雲也飄走了。李白一個人坐著看山，覺得山也像朋友一樣看著他。",
+      "ja": "鳥は飛び去り、最後の雲も流れていきました。ひとりで山を見ていた李白は、山も友だちのように自分を見ていると感じました。",
+      "fr": "Les oiseaux étaient partis, le dernier nuage aussi. Seul face à la montagne, Li Bai sentait qu'elle le regardait comme une amie.",
+      "es": "Los pájaros se habían ido y la última nube también. Li Bai, sentado solo ante la montaña, sintió que ella lo miraba como una amiga."
+    },
+    "poem": {
+      "title": "独坐敬亭山",
+      "titlePinyin": "Dú Zuò Jìngtíng Shān",
+      "lines": [
+        {
+          "text": "众鸟高飞尽，",
+          "pinyin": "zhòng niǎo gāo fēi jìn",
+          "meaning": {
+            "en": "All the birds have flown high and away",
+            "zh-Hans": "鸟儿们高高地飞走了",
+            "zh-Hant": "鳥兒們高高地飛走了",
+            "ja": "鳥たちは高く飛び去り",
+            "fr": "Tous les oiseaux se sont envolés",
+            "es": "Todos los pájaros volaron lejos"
+          }
+        },
+        {
+          "text": "孤云独去闲。",
+          "pinyin": "gū yún dú qù xián",
+          "meaning": {
+            "en": "A lonely cloud drifts slowly off",
+            "zh-Hans": "一朵孤单的云慢慢飘走",
+            "zh-Hant": "一朵孤單的雲慢慢飄走",
+            "ja": "雲が一つ、ゆったり流れていく",
+            "fr": "Un nuage seul s'éloigne doucement",
+            "es": "Una nube sola se aleja despacio"
+          }
+        },
+        {
+          "text": "相看两不厌，",
+          "pinyin": "xiāng kàn liǎng bú yàn",
+          "meaning": {
+            "en": "We look at each other and never grow tired",
+            "zh-Hans": "我们互相看着，怎么也看不够",
+            "zh-Hant": "我們互相看著，怎麼也看不夠",
+            "ja": "見つめ合ってどちらもあきない",
+            "fr": "On se regarde sans jamais se lasser",
+            "es": "Nos miramos sin cansarnos nunca"
+          }
+        },
+        {
+          "text": "只有敬亭山。",
+          "pinyin": "zhǐ yǒu jìng tíng shān",
+          "meaning": {
+            "en": "Only Mount Jingting and I",
+            "zh-Hans": "只有我和敬亭山",
+            "zh-Hant": "只有我和敬亭山",
+            "ja": "ただ敬亭山だけがいる",
+            "fr": "Il n'y a que le mont Jingting",
+            "es": "Solo queda el monte Jingting"
+          }
+        }
+      ],
+      "words": [
+        {
+          "hanzi": "鸟",
+          "pinyin": "niǎo",
+          "image": "bird",
+          "meaning": {
+            "en": "bird",
+            "zh-Hans": "小鸟",
+            "zh-Hant": "小鳥",
+            "ja": "鳥",
+            "fr": "oiseau",
+            "es": "pájaro"
+          }
+        },
+        {
+          "hanzi": "高",
+          "pinyin": "gāo",
+          "image": "high",
+          "meaning": {
+            "en": "high, tall",
+            "zh-Hans": "很高",
+            "zh-Hant": "很高",
+            "ja": "高い",
+            "fr": "haut, grand",
+            "es": "alto"
+          }
+        },
+        {
+          "hanzi": "看",
+          "pinyin": "kàn",
+          "image": "look",
+          "meaning": {
+            "en": "look",
+            "zh-Hans": "看见",
+            "zh-Hant": "看見",
+            "ja": "見る",
+            "fr": "regarder",
+            "es": "mirar"
+          }
+        },
+        {
+          "hanzi": "闲",
+          "pinyin": "xián",
+          "image": "relaxed",
+          "meaning": {
+            "en": "relaxed",
+            "zh-Hans": "悠闲",
+            "zh-Hant": "悠閒",
+            "ja": "のんびり",
+            "fr": "détendu",
+            "es": "tranquilo"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "qiupu",
+    "year": 754,
+    "age": 53,
+    "place": "秋浦",
+    "placePinyin": "Qiūpǔ",
+    "placeName": {
+      "en": "Qiupu",
+      "zh-Hans": "秋浦",
+      "zh-Hant": "秋浦",
+      "ja": "秋浦（しゅうほ）",
+      "fr": "Qiupu",
+      "es": "Qiupu"
+    },
+    "story": {
+      "en": "Li Bai was growing older. One day he looked in the mirror and was surprised by his white hair. He joked that his worries had made it grow miles long!",
+      "zh-Hans": "李白慢慢变老了。有一天他照镜子，被自己的白头发吓了一跳。他夸张地说，因为忧愁，白发长到了三千丈！",
+      "zh-Hant": "李白慢慢變老了。有一天他照鏡子，被自己的白頭髮嚇了一跳。他誇張地說，因為憂愁，白髮長到了三千丈！",
+      "ja": "李白も年をとりました。ある日、鏡を見て自分の白い髪にびっくり。心配ごとのせいで三千丈にものびた、と大げさに書きました！",
+      "fr": "Li Bai vieillissait. Un jour, dans le miroir, ses cheveux blancs l'ont surpris. Il a écrit, en exagérant, que ses soucis les avaient fait pousser sur des kilomètres !",
+      "es": "Li Bai se hacía mayor. Un día se miró al espejo y le sorprendió su pelo blanco. Exageró diciendo que las penas lo habían hecho crecer ¡kilómetros!"
+    },
+    "poem": {
+      "title": "秋浦歌（其十五）",
+      "titlePinyin": "Qiūpǔ Gē",
+      "lines": [
+        {
+          "text": "白发三千丈，",
+          "pinyin": "bái fà sān qiān zhàng",
+          "meaning": {
+            "en": "My white hair is thirty thousand feet long",
+            "zh-Hans": "我的白发有三千丈长",
+            "zh-Hant": "我的白髮有三千丈長",
+            "ja": "白い髪は三千丈",
+            "fr": "Mes cheveux blancs font trois mille toises",
+            "es": "Mi pelo blanco mide treinta mil pies"
+          }
+        },
+        {
+          "text": "缘愁似个长。",
+          "pinyin": "yuán chóu sì gè cháng",
+          "meaning": {
+            "en": "It grew this long because of my worries",
+            "zh-Hans": "因为忧愁才长得这么长",
+            "zh-Hant": "因為憂愁才長得這麼長",
+            "ja": "うれいのせいでこんなに長くなった",
+            "fr": "Mes soucis les ont faits si longs",
+            "es": "Creció tanto por mis penas"
+          }
+        },
+        {
+          "text": "不知明镜里，",
+          "pinyin": "bù zhī míng jìng lǐ",
+          "meaning": {
+            "en": "In the bright mirror, I do not know",
+            "zh-Hans": "不知道明亮的镜子里",
+            "zh-Hant": "不知道明亮的鏡子裡",
+            "ja": "明るい鏡の中を見てもわからない",
+            "fr": "Dans le clair miroir, je ne sais",
+            "es": "En el claro espejo, no sé"
+          }
+        },
+        {
+          "text": "何处得秋霜。",
+          "pinyin": "hé chù dé qiū shuāng",
+          "meaning": {
+            "en": "Where did this autumn frost come from?",
+            "zh-Hans": "从哪里来了这样的秋霜",
+            "zh-Hant": "從哪裡來了這樣的秋霜",
+            "ja": "この秋の霜はどこから来たのだろう",
+            "fr": "D'où vient ce givre d'automne ?",
+            "es": "¿De dónde vino esta escarcha de otoño?"
+          }
+        }
+      ],
+      "words": [
+        {
+          "hanzi": "白发",
+          "pinyin": "bái fà",
+          "image": "whitehair",
+          "meaning": {
+            "en": "white hair",
+            "zh-Hans": "白头发",
+            "zh-Hant": "白頭髮",
+            "ja": "白い髪",
+            "fr": "cheveux blancs",
+            "es": "pelo blanco"
+          }
+        },
+        {
+          "hanzi": "愁",
+          "pinyin": "chóu",
+          "image": "worry",
+          "meaning": {
+            "en": "worry",
+            "zh-Hans": "忧愁",
+            "zh-Hant": "憂愁",
+            "ja": "うれい",
+            "fr": "souci",
+            "es": "pena"
+          }
+        },
+        {
+          "hanzi": "知",
+          "pinyin": "zhī",
+          "image": "know",
+          "meaning": {
+            "en": "know",
+            "zh-Hans": "知道",
+            "zh-Hant": "知道",
+            "ja": "知る",
+            "fr": "savoir",
+            "es": "saber"
+          }
+        },
+        {
+          "hanzi": "何处",
+          "pinyin": "hé chù",
+          "image": "where",
+          "meaning": {
+            "en": "where",
+            "zh-Hans": "哪里",
+            "zh-Hant": "哪裡",
+            "ja": "どこ",
+            "fr": "où",
+            "es": "dónde"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "taohuatan",
+    "year": 755,
+    "age": 54,
+    "place": "桃花潭",
+    "placePinyin": "Táohuā Tán",
+    "placeName": {
+      "en": "Peach Blossom Pool",
+      "zh-Hans": "桃花潭",
+      "zh-Hant": "桃花潭",
+      "ja": "桃花潭（とうかたん）",
+      "fr": "Étang aux Fleurs de pêcher",
+      "es": "Estanque de los Durazneros"
+    },
+    "story": {
+      "en": "Li Bai stayed with his friend Wang Lun. As his boat was about to leave, he heard singing: Wang Lun had come to say goodbye! Li Bai thanked him with this poem.",
+      "zh-Hans": "李白在朋友汪伦家做客。船快要开走时，他忽然听见歌声，原来是汪伦来送他！李白写了这首诗感谢他。",
+      "zh-Hant": "李白在朋友汪倫家做客。船快要開走時，他忽然聽見歌聲，原來是汪倫來送他！李白寫了這首詩感謝他。",
+      "ja": "李白は友だちの汪倫をたずねました。船が出ようとしたとき、歌声が聞こえました。汪倫が見送りに来てくれたのです！李白はこの詩でお礼を伝えました。",
+      "fr": "Li Bai a rendu visite à son ami Wang Lun. Au départ du bateau, il a entendu chanter : Wang Lun venait lui dire au revoir ! Li Bai l'a remercié avec ce poème.",
+      "es": "Li Bai visitó a su amigo Wang Lun. Cuando su barco iba a partir, oyó cantar: ¡Wang Lun había venido a despedirse! Li Bai le dio las gracias con este poema."
+    },
+    "poem": {
+      "title": "赠汪伦",
+      "titlePinyin": "Zèng Wāng Lún",
+      "lines": [
+        {
+          "text": "李白乘舟将欲行，",
+          "pinyin": "lǐ bái chéng zhōu jiāng yù xíng",
+          "meaning": {
+            "en": "Li Bai is in his boat, about to leave",
+            "zh-Hans": "李白坐上船，正要出发",
+            "zh-Hant": "李白坐上船，正要出發",
+            "ja": "李白は舟に乗り、出発するところ",
+            "fr": "Li Bai, en barque, va partir",
+            "es": "Li Bai está en su barca, a punto de partir"
+          }
+        },
+        {
+          "text": "忽闻岸上踏歌声。",
+          "pinyin": "hū wén àn shàng tà gē shēng",
+          "meaning": {
+            "en": "Suddenly he hears singing and stamping on shore",
+            "zh-Hans": "忽然听见岸上有人踏着拍子唱歌",
+            "zh-Hant": "忽然聽見岸上有人踏著拍子唱歌",
+            "ja": "ふと岸から足ぶみと歌声が聞こえる",
+            "fr": "Soudain, on chante et danse sur la rive",
+            "es": "De pronto oye cantos y pasos en la orilla"
+          }
+        },
+        {
+          "text": "桃花潭水深千尺，",
+          "pinyin": "táo huā tán shuǐ shēn qiān chǐ",
+          "meaning": {
+            "en": "Peach Blossom Pool is a thousand feet deep",
+            "zh-Hans": "桃花潭的水有千尺深",
+            "zh-Hant": "桃花潭的水有千尺深",
+            "ja": "桃花潭の水は千尺も深いけれど",
+            "fr": "L'étang est profond de mille pieds",
+            "es": "El estanque tiene mil pies de hondo"
+          }
+        },
+        {
+          "text": "不及汪伦送我情。",
+          "pinyin": "bù jí wāng lún sòng wǒ qíng",
+          "meaning": {
+            "en": "But not as deep as Wang Lun's friendship",
+            "zh-Hans": "也比不上汪伦送我的情谊深",
+            "zh-Hant": "也比不上汪倫送我的情誼深",
+            "ja": "汪倫の友情の深さにはかなわない",
+            "fr": "Moins que l'amitié de Wang Lun",
+            "es": "Pero no tanto como la amistad de Wang Lun"
+          }
+        }
+      ],
+      "words": [
+        {
+          "hanzi": "舟",
+          "pinyin": "zhōu",
+          "image": "boat",
+          "meaning": {
+            "en": "boat",
+            "zh-Hans": "小船",
+            "zh-Hant": "小船",
+            "ja": "舟",
+            "fr": "barque",
+            "es": "barca"
+          }
+        },
+        {
+          "hanzi": "歌",
+          "pinyin": "gē",
+          "image": "song",
+          "meaning": {
+            "en": "song",
+            "zh-Hans": "歌曲",
+            "zh-Hant": "歌曲",
+            "ja": "歌",
+            "fr": "chanson",
+            "es": "canción"
+          }
+        },
+        {
+          "hanzi": "桃花",
+          "pinyin": "táo huā",
+          "image": "peachblossom",
+          "meaning": {
+            "en": "peach blossom",
+            "zh-Hans": "桃树的花",
+            "zh-Hant": "桃樹的花",
+            "ja": "桃の花",
+            "fr": "fleur de pêcher",
+            "es": "flor de durazno"
+          }
+        },
+        {
+          "hanzi": "水",
+          "pinyin": "shuǐ",
+          "image": "water",
+          "meaning": {
+            "en": "water",
+            "zh-Hans": "清水",
+            "zh-Hant": "清水",
+            "ja": "水",
+            "fr": "eau",
+            "es": "agua"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "baidicheng",
+    "year": 759,
+    "age": 58,
+    "place": "白帝城",
+    "placePinyin": "Báidì Chéng",
+    "placeName": {
+      "en": "Baidicheng",
+      "zh-Hans": "白帝城",
+      "zh-Hant": "白帝城",
+      "ja": "白帝城（はくていじょう）",
+      "fr": "Baidicheng",
+      "es": "Baidicheng"
+    },
+    "story": {
+      "en": "Li Bai had been ordered to live far away as a punishment. On the way, at Baidicheng, he heard wonderful news: he was free! His boat raced home down the Yangtze.",
+      "zh-Hans": "李白受到处罚，要去很远的地方。走到白帝城时，他听到了好消息：他自由了！小船沿着长江飞快地往回走。",
+      "zh-Hant": "李白受到處罰，要去很遠的地方。走到白帝城時，他聽到了好消息：他自由了！小船沿著長江飛快地往回走。",
+      "ja": "李白は罰として遠い土地へ行かされるところでした。とちゅうの白帝城で、うれしい知らせが届きます。自由になったのです！舟は長江を飛ぶように下りました。",
+      "fr": "Puni, Li Bai devait partir vivre très loin. En chemin, à Baidicheng, il apprit une merveilleuse nouvelle : il était libre ! Sa barque fila sur le Yangtsé.",
+      "es": "Como castigo, Li Bai debía irse a vivir muy lejos. En el camino, en Baidicheng, recibió una gran noticia: ¡era libre! Su barca voló río abajo por el Yangtsé."
+    },
+    "poem": {
+      "title": "早发白帝城",
+      "titlePinyin": "Zǎo Fā Báidì Chéng",
+      "lines": [
+        {
+          "text": "朝辞白帝彩云间，",
+          "pinyin": "zhāo cí bái dì cǎi yún jiān",
+          "meaning": {
+            "en": "At dawn I leave Baidi among bright clouds",
+            "zh-Hans": "早晨告别彩云中的白帝城",
+            "zh-Hant": "早晨告別彩雲中的白帝城",
+            "ja": "朝、色づく雲の中の白帝城に別れる",
+            "fr": "À l'aube, je quitte Baidi dans les nuages colorés",
+            "es": "Al alba dejo Baidi entre nubes de colores"
+          }
+        },
+        {
+          "text": "千里江陵一日还。",
+          "pinyin": "qiān lǐ jiāng líng yí rì huán",
+          "meaning": {
+            "en": "Jiangling, a thousand li away, in just one day",
+            "zh-Hans": "千里外的江陵，一天就能回到",
+            "zh-Hant": "千里外的江陵，一天就能回到",
+            "ja": "千里先の江陵へたった一日で帰る",
+            "fr": "Jiangling, à mille lis, en un seul jour",
+            "es": "Jiangling, a mil li, en un solo día"
+          }
+        },
+        {
+          "text": "两岸猿声啼不住，",
+          "pinyin": "liǎng àn yuán shēng tí bú zhù",
+          "meaning": {
+            "en": "On both banks, gibbons call without stopping",
+            "zh-Hans": "两岸的猿猴不停地叫",
+            "zh-Hant": "兩岸的猿猴不停地叫",
+            "ja": "両岸のサルの声が鳴りやまない",
+            "fr": "Sur les deux rives, les gibbons crient sans fin",
+            "es": "En ambas orillas los gibones no paran de gritar"
+          }
+        },
+        {
+          "text": "轻舟已过万重山。",
+          "pinyin": "qīng zhōu yǐ guò wàn chóng shān",
+          "meaning": {
+            "en": "My light boat has passed ten thousand mountains",
+            "zh-Hans": "轻快的小船已经过了万座山",
+            "zh-Hant": "輕快的小船已經過了萬座山",
+            "ja": "軽い舟はもう、いくつもの山をこえた",
+            "fr": "Ma barque légère a passé dix mille monts",
+            "es": "Mi barca ligera ya pasó diez mil montañas"
+          }
+        }
+      ],
+      "words": [
+        {
+          "hanzi": "猿",
+          "pinyin": "yuán",
+          "image": "ape",
+          "meaning": {
+            "en": "ape",
+            "zh-Hans": "猿猴",
+            "zh-Hant": "猿猴",
+            "ja": "サル",
+            "fr": "singe",
+            "es": "simio"
+          }
+        },
+        {
+          "hanzi": "声",
+          "pinyin": "shēng",
+          "image": "sound",
+          "meaning": {
+            "en": "sound",
+            "zh-Hans": "声音",
+            "zh-Hant": "聲音",
+            "ja": "声・音",
+            "fr": "son",
+            "es": "sonido"
+          }
+        },
+        {
+          "hanzi": "岸",
+          "pinyin": "àn",
+          "image": "shore",
+          "meaning": {
+            "en": "shore",
+            "zh-Hans": "岸边",
+            "zh-Hant": "岸邊",
+            "ja": "岸",
+            "fr": "rive",
+            "es": "orilla"
+          }
+        },
+        {
+          "hanzi": "万",
+          "pinyin": "wàn",
+          "image": "tenthousand",
+          "meaning": {
+            "en": "ten thousand",
+            "zh-Hans": "一万",
+            "zh-Hant": "一萬",
+            "ja": "一万",
+            "fr": "dix mille",
+            "es": "diez mil"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "dangtu",
+    "year": 762,
+    "age": 61,
+    "place": "当涂",
+    "placePinyin": "Dāngtú",
+    "placeName": {
+      "en": "Dangtu",
+      "zh-Hans": "当涂",
+      "zh-Hant": "當塗",
+      "ja": "当塗（とうと）",
+      "fr": "Dangtu",
+      "es": "Dangtu"
+    },
+    "story": {
+      "en": "This is the last stop. On the Double Ninth Festival, Li Bai climbed a hill, danced, and felt the moon asking him to stay. He died in Dangtu in 762, but children still read his poems today, just like you!",
+      "zh-Hans": "这是最后一站。重阳节，李白登上龙山，跳起舞来，觉得月亮在挽留他。公元 762 年，他在当涂去世。可是直到今天，孩子们还在读他的诗，就像你一样！",
+      "zh-Hant": "這是最後一站。重陽節，李白登上龍山，跳起舞來，覺得月亮在挽留他。西元 762 年，他在當塗去世。可是直到今天，孩子們還在讀他的詩，就像你一樣！",
+      "ja": "ここが最後の場所です。重陽の節句に、李白は龍山に登っておどり、月に引きとめられているように感じました。762年に当塗で亡くなりましたが、その詩は今も子どもたちに読まれています。あなたのように！",
+      "fr": "C'est la dernière étape. À la fête du Double Neuf, Li Bai est monté sur une colline, a dansé et a cru que la lune le retenait. Il est mort à Dangtu en 762, mais les enfants lisent encore ses poèmes, comme toi !",
+      "es": "Esta es la última parada. En la fiesta del Doble Nueve, Li Bai subió a una colina, bailó y sintió que la luna le pedía quedarse. Murió en Dangtu en 762, pero los niños aún leen sus poemas, ¡como tú!"
+    },
+    "poem": {
+      "title": "九日龙山饮",
+      "titlePinyin": "Jiǔ Rì Lóngshān Yǐn",
+      "lines": [
+        {
+          "text": "九日龙山饮，",
+          "pinyin": "jiǔ rì lóng shān yǐn",
+          "meaning": {
+            "en": "On the Double Ninth I drink on Dragon Hill",
+            "zh-Hans": "重阳节在龙山上喝酒",
+            "zh-Hant": "重陽節在龍山上喝酒",
+            "ja": "重陽の日に龍山で酒を飲む",
+            "fr": "Au Double Neuf, je bois sur le mont du Dragon",
+            "es": "En el Doble Nueve bebo en el monte del Dragón"
+          }
+        },
+        {
+          "text": "黄花笑逐臣。",
+          "pinyin": "huáng huā xiào zhú chén",
+          "meaning": {
+            "en": "Yellow chrysanthemums laugh at me, sent away",
+            "zh-Hans": "菊花好像在笑我这个被赶走的人",
+            "zh-Hant": "菊花好像在笑我這個被趕走的人",
+            "ja": "菊の花が追われた私を笑っている",
+            "fr": "Les chrysanthèmes rient de moi, l'exilé",
+            "es": "Los crisantemos se ríen de mí, el desterrado"
+          }
+        },
+        {
+          "text": "醉看风落帽，",
+          "pinyin": "zuì kàn fēng luò mào",
+          "meaning": {
+            "en": "Tipsy, I watch the wind blow off my hat",
+            "zh-Hans": "醉眼看着风把帽子吹落",
+            "zh-Hant": "醉眼看著風把帽子吹落",
+            "ja": "酔って、風が帽子を落とすのを見る",
+            "fr": "Ivre, je vois le vent emporter mon chapeau",
+            "es": "Ebrio, veo al viento llevarse mi sombrero"
+          }
+        },
+        {
+          "text": "舞爱月留人。",
+          "pinyin": "wǔ ài yuè liú rén",
+          "meaning": {
+            "en": "I dance, and love how the moon asks me to stay",
+            "zh-Hans": "跳起舞，喜欢月亮挽留我",
+            "zh-Hant": "跳起舞，喜歡月亮挽留我",
+            "ja": "おどれば、引きとめてくれる月がいとしい",
+            "fr": "Je danse, et j'aime la lune qui me retient",
+            "es": "Bailo y amo la luna que me pide quedarme"
+          }
+        }
+      ],
+      "words": [
+        {
+          "hanzi": "九",
+          "pinyin": "jiǔ",
+          "image": "nine",
+          "meaning": {
+            "en": "nine",
+            "zh-Hans": "数字九",
+            "zh-Hant": "數字九",
+            "ja": "九",
+            "fr": "neuf",
+            "es": "nueve"
+          }
+        },
+        {
+          "hanzi": "笑",
+          "pinyin": "xiào",
+          "image": "laugh",
+          "meaning": {
+            "en": "laugh",
+            "zh-Hans": "大笑",
+            "zh-Hant": "大笑",
+            "ja": "笑う",
+            "fr": "rire",
+            "es": "reír"
+          }
+        },
+        {
+          "hanzi": "帽",
+          "pinyin": "mào",
+          "image": "hat",
+          "meaning": {
+            "en": "hat",
+            "zh-Hans": "帽子",
+            "zh-Hant": "帽子",
+            "ja": "帽子",
+            "fr": "chapeau",
+            "es": "sombrero"
+          }
+        },
+        {
+          "hanzi": "舞",
+          "pinyin": "wǔ",
+          "image": "dance",
+          "meaning": {
+            "en": "dance",
+            "zh-Hans": "跳舞",
+            "zh-Hant": "跳舞",
+            "ja": "おどり",
+            "fr": "danse",
+            "es": "baile"
+          }
+        }
+      ]
+    }
+  }
+]
